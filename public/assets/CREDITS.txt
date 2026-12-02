@@ -1,0 +1,6 @@
+﻿All CC0 (public domain):
+Felt: ambientCG Fabric033 (ambientcg.com/view?id=Fabric033)
+Walnut: Poly Haven walnut_veneer_02 (polyhaven.com/a/walnut_veneer_02)
+Marble: Poly Haven marble_01 (polyhaven.com/a/marble_01)
+Lighting HDRI: Poly Haven cinema_lobby (polyhaven.com/a/cinema_lobby)
+Fonts (SIL OFL, loaded from Google Fonts): Source Serif 4, Manrope

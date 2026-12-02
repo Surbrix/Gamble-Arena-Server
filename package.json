@@ -1,0 +1,12 @@
+{
+  "name": "gamble-arena",
+  "version": "1.1.0",
+  "private": true,
+  "description": "First-person 3D casino you play with friends in the browser (play coins only).",
+  "scripts": {
+    "start": "node server.js",
+    "online": "node online.js",
+    "test": "node tests/rtp.js"
+  },
+  "engines": { "node": ">=20" }
+}
